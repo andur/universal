@@ -1,0 +1,1 @@
+﻿New-PSUTag -Name "Infrastructure" -Description "Network-Ressources" -DisplayInPortal -Role @('Operator') -Icon "tags"

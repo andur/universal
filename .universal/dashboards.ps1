@@ -1,0 +1,1 @@
+﻿New-PSUApp -Name "PowershellUniversalApps.ClientManager" -FilePath "dashboards\PowershellUniversalApps.ClientManager\PowershellUniversalApps.ClientManager.ps1" -BaseUrl "/ClientManager" -Environment "PowerShell 7" -Role @('Operator') -AutoDeploy -Description "manage Workstations"
